@@ -3,9 +3,6 @@ Welcome to the Nexus wiki!
 # [FAQ](FAQ)
 Frequently asked questions.
 
-# [Troubleshooting](Troubleshooting)
-Frequently asked questions.
-
 # [Addon Quickstart Guide](Addon-Quickstart)
 Essentials to create an addon.
 
