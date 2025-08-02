@@ -1,6 +1,12 @@
 ### Nexus not showing in OBS / other streaming software?  
 Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
 
+### How do I run Nexus with Reshade?
+Nexus stays as `<GW2>/d3d11.dll` while reshade has to be named `dxgi.dll` and stay at `<GW2>/dxgi.dll`.
+This is sometimes not sufficient however. Place a **copy** of Reshade at `<GW2>/bin64/cef/dxgi.dll`.
+Subsequently you might have to adjust where your Reshade effects and textures are loaded from.
+The reason for the copy is that for some users `dxgi.dll` gets loaded into the launcher (CEF) and not by the game directly.
+
 ### No addons folder is created and it doesn't work?
 The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
 Refer to: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
