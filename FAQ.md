@@ -1,0 +1,15 @@
+### Q: Nexus not showing in OBS / other streaming software?  
+A: Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
+
+### Q: No addons folder is created and it doesn't work?
+A: The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
+Refer to: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
+
+To fix it, you have to explicitly disable the safe DLL search in Windows.
+1. Press Windows Key + R, which will open a Run window, type "regedit" and hit enter. The Registry Editor will open, you can also access it by searching for it in the regular windows search.
+2. It will ask you for permission, click okay/yes.
+3. Either via the search/folder bar at the top of the Registry Editor, or via the folders on the left hand side, navigate to `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\`
+4. Check if the key/"file" `SafeDllSearchMode` already exists
+    - If it exists, set its value to 0.
+    - If it doesn't exist, right click and create a new `DWORD`, name it as above and set its value to 0.
+5. Lastly, restart your computer
