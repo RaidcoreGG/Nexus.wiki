@@ -6,7 +6,10 @@ Frequently asked questions.
 # [Troubleshooting](Troubleshooting)
 Frequently asked questions.
 
-# [API](API)
+# [Addon Quickstart Guide](Addon-Quickstart)
+Essentials to create an addon.
+
+# [API Reference](API)
 Documentation about the developer API used to create addons.
 
 # [Launch Parameters](Launch-Parameters)
