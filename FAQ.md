@@ -1,8 +1,8 @@
-### Q: Nexus not showing in OBS / other streaming software?  
-A: Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
+### Nexus not showing in OBS / other streaming software?  
+Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
 
-### Q: No addons folder is created and it doesn't work?
-A: The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
+### No addons folder is created and it doesn't work?
+The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
 Refer to: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
 
 To fix it, you have to explicitly disable the safe DLL search in Windows.
