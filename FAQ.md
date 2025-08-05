@@ -1,6 +1,10 @@
 ### Nexus not showing in OBS / other streaming software?  
 Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
 
+### How do I run Nexus with another d3d11.dll?
+Nexus stays as `<GW2>/d3d11.dll` while the other one has to be named `d3d11_chainload.dll` and stay at `<GW2>/d3d11_chainload.dll`.
+Nexus will forward any DirectX call to the chainload.
+
 ### How do I run Nexus with Reshade?
 Nexus stays as `<GW2>/d3d11.dll` while reshade has to be named `dxgi.dll` and stay at `<GW2>/dxgi.dll`.
 This is sometimes not sufficient however. Place a **copy** of Reshade at `<GW2>/bin64/cef/dxgi.dll`.
