@@ -1,4 +1,7 @@
-### Nexus not showing in OBS / other streaming software?  
+### How can I change my font / add a custom font?
+Fonts are loaded from `<GW2>/addons/Nexus/Fonts`. Place a `.ttf` file in there and it will be listed under the Options -> Style -> Font dropdown.
+
+### Nexus not showing in OBS / other streaming software?
 Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
 
 ### How do I run Nexus with another d3d11.dll?
