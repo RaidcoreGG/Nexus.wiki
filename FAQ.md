@@ -3,6 +3,11 @@ Fonts are loaded from `<GW2>/addons/Nexus/Fonts`. Place a `.ttf` file in there a
 
 ***
 
+### How can I modify textures of addons?
+Custom user textures are loaded from `<GW2>/addons/Nexus/Textures`. Place an image `<TEX_ID>.png` where `<TEX_ID>` matches the identifier of the texture within Nexus. You can check loaded textures and their IDs from the Debug menu under "Textures".
+
+***
+
 ### Nexus not showing in OBS / other streaming software?
 Nexus works as any generic overlay (steam, discord, etc.) make sure to check "Capture Third-Party Overlays".
 
