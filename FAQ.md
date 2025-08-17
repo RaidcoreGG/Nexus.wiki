@@ -27,6 +27,12 @@ The reason for the copy is that for some users `dxgi.dll` gets loaded into the l
 
 ***
 
+### How do I uninstall Nexus?
+Nexus itself is a single file `d3d11.dll` which will be located in your game's folder. (Usually `C:\Program Files\Guild Wars2\d3d11.dll`.)
+If you also want to delete any addons and their configurations, delete the `addons` folder as well.
+
+***
+
 ### No addons folder is created and it doesn't work?
 The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
 Refer to: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
