@@ -33,7 +33,7 @@ If you also want to delete any addons and their configurations, delete the `addo
 
 ***
 
-### No addons folder is created and it doesn't work?
+### No addons folder is created and it doesn't work? (Or it stopped working.)
 The way Nexus works is by pretending to be DirectX11. Most executables/games will first look in their own folder for dll files, before searching the system folder. This can be considered a pretty big security issue and as such Windows tried to close it.
 Refer to: https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
 
